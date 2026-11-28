@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Newspaper Page</title>
+<style>
+* { box-sizing:border-box; }
+body { font-family:Arial; margin:0; padding:20px; }
+header, footer {
+  background:#1b3f7f; color:white;
+  padding:20px; text-align:center;
+  border-radius:10px;
+}
+nav a { color:white; margin:10px; text-decoration:none; }
+.content { display:flex; gap:20px; margin:20px 0; }
+main { flex:3; display:grid; gap:15px; }
+article, aside {
+  padding:15px; background:#eee; border-radius:10px;
+}
+aside { flex:1; }
+img { max-width:100%; }
+table { width:100%; border-collapse:collapse; }
+th,td { padding:10px; border:1px solid #ccc; }
+th { background:#dceeff; }
+@media(max-width:600px) {
+  .content { flex-direction:column; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Newspaper</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="content">
+<main>
+<article>
+<h2>Article 1</h2>
+<figure>
+<img src="https://via.placeholder.com/300x150" alt="News">
+<figcaption>News Image</figcaption>
+</figure>
+<p>This is the first news article.</p>
+</article>
+
+<article>
+<h2>Article 2</h2>
+<p>This is the second news article.</p>
+</article>
+
+<article>
+<h2>Article 3</h2>
+<p>This is the third news article.</p>
+</article>
+</main>
+
+<aside>
+<h3>Related News</h3>
+<ul>
+<li>News 1</li>
+<li>News 2</li>
+<li>News 3</li>
+</ul>
+</aside>
+</div>
+
+<section>
+<h2>Recent Posts</h2>
+<table>
+<caption>List of Posts</caption>
+<tr><th>Post</th><th>Date</th><th>Author</th></tr>
+<tr><td>Post 1</td><td>2024-08-20</td><td>Author 1</td></tr>
+<tr><td>Post 2</td><td>2024-08-21</td><td>Author 2</td></tr>
+</table>
+</section>
+
+<footer>
+<p>© 2024 Newspaper. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
